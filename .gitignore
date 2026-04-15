@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+
+# OS/IDE
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Generated outputs and large media
+output/
+videotest/
+runs/detect/predict/
+runs/detect/predict2/
+archive.zip

@@ -1,0 +1,12 @@
+train: datasets/vehicle/images/train
+val: datasets/vehicle/images/val
+
+names:
+  0: auto
+  1: bus
+  2: car
+  3: lcv
+  4: motorcycle
+  5: multiaxle
+  6: tractor
+  7: truck
